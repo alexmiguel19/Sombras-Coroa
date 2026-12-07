@@ -1,4 +1,4 @@
-# Como jogar — *Sombras sobre a Coroa*
+# Como jogar — *Sombras sob a Coroa*
 
 ## A tua missão
 

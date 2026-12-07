@@ -1,4 +1,4 @@
-# Sombras sobre a Coroa
+# Sombras sob a Coroa
 
 Jogo educativo de História em 3D, no navegador, para alunos do **7.º ano** (12–13 anos).
 Em cerca de **15 minutos**, o aluno acompanha as três Guerras Fernandinas e chega ao Tratado de Salvaterra de Magos, percebendo como se gerou a **crise dinástica de 1383–1385**.

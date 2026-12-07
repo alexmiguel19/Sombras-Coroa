@@ -109,7 +109,7 @@ export class Epilogo extends Cena1PacoReal {
     await game.busyWith(() =>
       ui.card(
         `<div class="date">${escapeHtml(T.textos.morte_data)}</div>
-         <h2>Sombras sobre a Coroa</h2>
+         <h2>Sombras sob a Coroa</h2>
          <p class="quote">${escapeHtml(T.textos.mensagem)}</p>`,
         'Jogar de novo',
       ),
